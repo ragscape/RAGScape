@@ -1,0 +1,15 @@
+Kestrelwood
+Accounts Receivable Aging Summary
+December 31, 2025
+
+Unpaid customer invoices grouped by time past due.
+
+Invoice status                    Balance (USD)
+-----------------------------     -------------
+Current                              $92,503.61
+1 to 30 days past due                $21,500.00
+31 to 60 days past due               $12,100.00
+61 to 90 days past due                $4,050.00
+More than 90 days past due            $5,960.00
+-----------------------------     -------------
+Total accounts receivable           $136,113.61

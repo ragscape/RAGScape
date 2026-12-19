@@ -1,0 +1,15 @@
+Kestrelwood
+Accounts Payable Aging Summary
+December 31, 2025
+
+Unpaid supplier bills grouped by time past due.
+
+Bill status                       Balance (USD)
+-----------------------------     -------------
+Current                               $9,850.00
+1 to 30 days past due                 $1,600.00
+31 to 60 days past due                $1,250.00
+61 to 90 days past due                  $500.00
+More than 90 days past due                $0.00
+-----------------------------     -------------
+Total accounts payable               $13,200.00
