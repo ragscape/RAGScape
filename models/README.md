@@ -1,6 +1,8 @@
 # Choosing a model for RAGScape
 
-Start with the model RAGScape recommends during setup. **Llama 3.1 8B** is the baseline for PCs with 8 GB or more of graphics memory (VRAM). On a CPU-only PC, setup recommends **Phi-3 Mini**.
+RAGScape uses [Ollama](https://github.com/ollama/ollama) to run open-weight models on your PC. Setup handles installation and recommends a model for your hardware.
+
+Meta’s [Llama 3.1 8B](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) is the baseline for PCs with 8 GB or more of graphics memory (VRAM). On a CPU-only PC, setup recommends **Phi-3 Mini**.
 
 To see the choices for your PC, open **Settings → AI Models → Model Manager** in RAGScape Monitor. This guide summarizes **preview catalog 3.4**. Your installed version and hardware can affect which models appear.
 
