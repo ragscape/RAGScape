@@ -20,6 +20,16 @@
 
 RAGScape reads PDFs, including scans, Word documents, Excel workbooks, PowerPoint presentations and text files. For questions about tables, RS-TableMath™ can calculate totals and percentages before the model writes the answer. Check important figures against the original report.
 
+## Search from your phone
+
+Use your phone’s browser to ask questions and check citations while your documents and AI model stay on your PC. You don’t need a mobile app.
+
+<p align="center">
+  <a href="https://ragscape.com/assets/example-phone.webp"><img src="images/remote-access-phone.webp" width="280" alt="RAGScape on a phone shows a question about Microsoft Azure revenue and an answer with two source citations. Open the full-size screenshot."></a>
+</p>
+
+[Remote Access](https://ragscape.com/faq/#phone) is off by default. You approve each phone or browser on your PC. Access is read-only, and the connection is encrypted end to end.
+
 ## Developer API
 
 **Planned for a future release.** The Preview has no public API. We plan to support applications that submit documents to RAGScape. The scope, timing and licensing are still open. If your application already saves files to a folder, you can [use a Watched Folder](docs/sources.md#watched-folders).
