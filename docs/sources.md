@@ -31,6 +31,6 @@ Use **In RAGScape** in the extension to see imported messages for the active Gma
 
 ## Other applications
 
-A **public developer API is planned**. There is no public API in the Preview. To suggest an integration, [contact thruData](https://ragscape.com/contact/) with the name of the application, what it produces and when you want RAGScape to receive it. A short fictional example is enough.
+A **public developer API is planned**. There is no public API in the Preview. [Suggest an integration on RAGScape.com](https://ragscape.com/contact/). Tell us which application you use, what it produces and when you want RAGScape to receive it. A short fictional example is enough.
 
-[How RAGScape handles your data](https://ragscape.com/privacy/) · [Back to RAGScape](../README.md)
+[RAGScape.com](https://ragscape.com/) · [Windows downloads](https://ragscape.com/download/) · [Privacy](https://ragscape.com/privacy/) · [All guides](../README.md)

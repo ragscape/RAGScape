@@ -1,6 +1,6 @@
 # Windows Preview
 
-The [official download page](https://ragscape.com/download/) lists Windows availability and, when a build is released, its version, date, installer size and verification details. Use that page for the installer.
+Visit **[RAGScape.com](https://ragscape.com/)** for product information and check [Windows downloads](https://ragscape.com/download/) for Preview availability. When a build is released, the download page lists its version, date, installer size and verification details.
 
 ## What the Preview covers
 
@@ -16,4 +16,4 @@ Preview features can change. Keep backups of important documents and check answe
 
 A public developer API for document ingestion is planned for a future release. No release date, technical specification or licensing terms have been announced.
 
-[Back to RAGScape](../README.md) · [Send feedback](https://ragscape.com/contact/)
+[Send feedback through RAGScape.com](https://ragscape.com/contact/) · [All guides](../README.md)

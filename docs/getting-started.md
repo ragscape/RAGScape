@@ -4,7 +4,7 @@ You can try RAGScape with two fictional reports before choosing any personal fil
 
 ## Install the Preview
 
-1. Check the [official Windows download page](https://ragscape.com/download/) for availability. When the installer is available, download it there and follow the verification instructions on that page.
+1. Visit [Windows downloads on RAGScape.com](https://ragscape.com/download/) to check Preview availability. When the installer is available, download it there and follow the verification instructions on that page.
 2. Allow time and disk space for setup to download the local AI model. Model files alone can take several gigabytes. See the [model catalog](../models/README.md) for estimates.
 3. Run the installer and review the [license agreement](https://ragscape.com/eula/). For a new installation on one PC, choose **Express Install**. Setup checks your hardware and recommends a model.
 4. Complete setup and open **RAGScape Monitor**. You can change models later under **Settings → AI Models → Model Manager**.
@@ -30,6 +30,6 @@ Switch to **Chat** for a conversation. In this separate example, the first quest
 | The answer comes from an unrelated file | Check the **Scope** bar. Limit the question to the relevant files or folder, then open the citation. |
 | The model runs slowly | Open [Model Manager](../models/README.md) and try a smaller model. Compare the same question with the same files. |
 
-For other questions, see the [FAQ](https://ragscape.com/faq/) or use **Feedback** in Monitor. Diagnostic logs may contain paths, questions or passages from your files. Leave them out if they could expose private information.
+For other questions, see the [FAQ](https://ragscape.com/faq/) or [send feedback through RAGScape.com](https://ragscape.com/contact/). If you use **Feedback** in Monitor, remember that diagnostic logs may contain paths, questions or passages from your files. Leave them out if they could expose private information.
 
-[Back to RAGScape](../README.md) · [Connect another source](sources.md)
+[RAGScape.com](https://ragscape.com/) · [All guides](../README.md) · [Connect another source](sources.md)

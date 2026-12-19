@@ -34,4 +34,4 @@ Qwen 3 14B used 1.5 GB more when the context window doubled. Leave room for othe
 
 This guide contains model information only. RAGScape downloads the selected model during setup or through Model Manager.
 
-[Back to RAGScape](../README.md) · [Getting started](../docs/getting-started.md)
+[RAGScape.com](https://ragscape.com/) · [Windows downloads](https://ragscape.com/download/) · [Send feedback](https://ragscape.com/contact/) · [Getting started](../docs/getting-started.md) · [All guides](../README.md)

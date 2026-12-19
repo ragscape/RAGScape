@@ -23,6 +23,6 @@ Divide the overdue amount by total receivables and multiply by 100. The result i
 
 If the answer is **0%**, check whether it cites the payables report. That report measures what Kestrelwood owes its suppliers.
 
-These simplified, synthetic reports illustrate a single question from the RAGScape comparison. They do not reproduce the full benchmark.
+These simplified, synthetic reports illustrate a single question from the [full comparison on RAGScape.com](https://ragscape.com/compare/). They do not reproduce the full benchmark.
 
-[Back to RAGScape](../README.md)
+[RAGScape.com](https://ragscape.com/) · [Windows downloads](https://ragscape.com/download/) · [Send feedback](https://ragscape.com/contact/) · [All guides](../README.md)

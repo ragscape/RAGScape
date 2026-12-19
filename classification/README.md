@@ -27,4 +27,4 @@ If every file goes to the same folder, check the **Scope** bar for a drop target
 
 To change a document’s assignment, right-click it in **Files** and choose **Add to Meta Folder** or **Remove from Meta Folder**.
 
-[Back to RAGScape](../README.md)
+[RAGScape.com](https://ragscape.com/) · [Windows downloads](https://ragscape.com/download/) · [Send feedback](https://ragscape.com/contact/) · [All guides](../README.md)

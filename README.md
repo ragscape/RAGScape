@@ -2,11 +2,11 @@
 
 **Private AI for your documents and email, right on your PC.** Search across files, ask follow-up questions and check the cited passages. RAGScape uses an open-weight model on your computer. No cloud AI subscription or API key is required.
 
-**[Windows download status](https://ragscape.com/download/)** · [Getting started](docs/getting-started.md) · [Try an example](examples/README.md) · [Privacy](https://ragscape.com/privacy/) · [FAQ](https://ragscape.com/faq/)
+**[RAGScape.com](https://ragscape.com/)** · [Windows downloads](https://ragscape.com/download/) · [Send feedback](https://ragscape.com/contact/) · [FAQ](https://ragscape.com/faq/)
 
 ![RAGScape Monitor shows Ambermill’s April 2025 income of $175,533 above the highlighted row in its profit and loss statement.](images/ambermill-income.webp)
 
-*Where did the answer come from? Open the citation to see the page. Here, Ambermill’s April income appears in the highlighted total row.*
+*Ambermill’s April income appears in the highlighted total row.* [See more product examples on RAGScape.com](https://ragscape.com/).
 
 ## Start with your documents
 
@@ -26,12 +26,12 @@ RAGScape reads PDFs, including scans, Word documents, Excel workbooks, PowerPoin
 
 ## Feedback during the Preview
 
-Use **Feedback** in RAGScape Monitor or [contact thruData](https://ragscape.com/contact/). For integration ideas, tell us which application you use and what you want to bring into RAGScape. Please use fictional examples and leave out confidential documents and account details.
+[Send feedback through RAGScape.com](https://ragscape.com/contact/) or use **Feedback** in RAGScape Monitor. For integration ideas, tell us which application you use and what you want to bring into RAGScape. Please use fictional examples and leave out confidential documents and account details.
 
 We handle feedback privately. GitHub Issues, Discussions and pull requests are closed during the Preview. Individual replies may not be possible.
 
 ---
 
-RAGScape is proprietary software from **thruData LLC**, free for personal use. This repository contains documentation, screenshots and sample reports only. It does not contain the application source code or model weights.
+RAGScape is proprietary software, free for personal use. This repository contains documentation, screenshots and sample reports only. It does not contain the application source code or model weights.
 
-[RAGScape.com](https://ragscape.com/) · [Preview status](docs/preview.md) · [License agreement](https://ragscape.com/eula/) · [Contact](https://ragscape.com/contact/)
+[RAGScape.com](https://ragscape.com/) · [Preview guide](docs/preview.md) · [Privacy](https://ragscape.com/privacy/) · [License agreement](https://ragscape.com/eula/)
